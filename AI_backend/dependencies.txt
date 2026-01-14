@@ -1,0 +1,9 @@
+pip install openai-whisper ffmpeg-python fastapi uvicorn python-multipart
+pip install pdfplumber python-docx
+pip install openai-whisper torch ffmpeg-python
+pip install transformers torch scikit-learn
+pip install google-generativeai
+pip install openai
+pip install openai google-generativeai python-dotenv
+pip install sentence-transformers faiss-cpu
+pip install pymongo
