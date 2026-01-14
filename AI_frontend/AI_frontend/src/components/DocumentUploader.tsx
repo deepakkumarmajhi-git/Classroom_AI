@@ -1,4 +1,5 @@
 import { useState } from "react";
+import Summery from "./summery";
 
 export default function DocumentUploader() {
   const [transcript, setTranscript] = useState("");
@@ -49,6 +50,7 @@ export default function DocumentUploader() {
         <div>
           <h4>🧾 Transcription</h4>
           <pre>{transcript}</pre>
+          <Summery />
         </div>
       )}
     </div>
